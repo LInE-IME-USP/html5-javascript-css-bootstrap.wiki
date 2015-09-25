@@ -1,0 +1,1 @@
+Este projeto tem como objetivo servir de versão inicial a projetos baseados em HTML no LInE.
