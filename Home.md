@@ -1,1 +1,1 @@
-Welcome to the html5-javascript-css-bootstrap wiki!
+* [Quais são e como instalar os pré-requisitos?](_Pré-requisitos)
